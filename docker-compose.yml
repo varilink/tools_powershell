@@ -1,0 +1,9 @@
+services:
+  powershell:
+    build: .
+    image: varilink/tools/powershell
+    stdin_open: true
+    tty: true
+    user: "${HOST_UID}:${HOST_GID}"
+    volumes:
+      - ./scripts/:/scripts/
